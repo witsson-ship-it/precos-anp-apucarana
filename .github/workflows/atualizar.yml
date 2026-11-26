@@ -14,6 +14,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install openpyxl
+      - run: sed -i 's|Request(url, headers|Request(url.replace("https://www.gov.br", "https://anp-precos-proxy.witsson.workers.dev"), headers|' scripts/update.py scripts/gerar_cidades.py
       - run: python scripts/update.py
       - run: python scripts/gerar_cidades.py
       - name: Commit
