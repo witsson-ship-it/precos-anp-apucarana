@@ -9,6 +9,7 @@ UF = "PARANA"
 UA = {"User-Agent": "Mozilla/5.0"}
 # Postos sempre incluidos (mesmo sem coleta na semana atual): usa o ultimo preco ANP disponivel.
 EXTRAS = ["10601388000130"]  # BRZ SUL / Posto Brasil Sul II, Av. Parana 196
+EXTRAS += ["11313479000132", "40631819000171", "03303619000163"]  # Catuai Apucarana, Catuai Brasil, V. Brambila (Av. Minas Gerais)
 NOMES = {"10601388000130": "Posto Brasil Sul II (Brz Sul Comercio De Combustiveis Ltda)"}
 MAX_SEMANAS = 8
 
