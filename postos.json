@@ -6,7 +6,7 @@
   "fonte": "ANP - Levantamento de Preços de Combustíveis (semanal)",
   "fonte_url": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas",
   "arquivo": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc/2026/revendas_lpc_2026_11_15-2026_11_21.xlsx",
-  "gerado_em": "2026-11-26T13:03:21+00:00",
+  "gerado_em": "2026-11-26T13:30:25+00:00",
   "postos": [
     {
       "cnpj": "16924981000101",
@@ -69,6 +69,32 @@
       "variacao": "sem alteração"
     },
     {
+      "cnpj": "11313479000132",
+      "nome": "Catuai Apucarana - Comercio De Combustiveis Ltda",
+      "razao": "Catuai Apucarana - Comercio De Combustiveis Ltda",
+      "bandeira": "Branca",
+      "endereco": "Avenida Minas Gerais, 860",
+      "bairro": "Jardim Apucarana",
+      "preco": 6.78,
+      "coleta": "2026-11-13",
+      "desatualizado": true,
+      "preco_anterior": 6.78,
+      "variacao": "sem alteração"
+    },
+    {
+      "cnpj": "40631819000171",
+      "nome": "Catuai Brasil - Comercio De Combustiveis Ltda",
+      "razao": "Catuai Brasil - Comercio De Combustiveis Ltda",
+      "bandeira": "Raizen",
+      "endereco": "Avenida Minas Gerais, 508",
+      "bairro": "Jardim Apucarana",
+      "preco": 6.78,
+      "coleta": "2026-11-13",
+      "desatualizado": true,
+      "preco_anterior": 6.78,
+      "variacao": "sem alteração"
+    },
+    {
       "cnpj": "77758316000171",
       "nome": "Posto Travain",
       "razao": ",Travain Transportes E Comercio De Combustíveis Ltda.",
@@ -87,6 +113,19 @@
       "bandeira": "Vibra",
       "endereco": "Avenida Parana, 196",
       "bairro": "Vila Cassala",
+      "preco": 6.79,
+      "coleta": "2026-11-13",
+      "desatualizado": true,
+      "preco_anterior": 6.79,
+      "variacao": "sem alteração"
+    },
+    {
+      "cnpj": "03303619000163",
+      "nome": "Posto V Brambila Ii",
+      "razao": "V. Brambila & Cia. Ltda.",
+      "bandeira": "Ipiranga",
+      "endereco": "Avenida Minas Gerais, 568",
+      "bairro": "Jd Apucarana",
       "preco": 6.79,
       "coleta": "2026-11-13",
       "desatualizado": true,
