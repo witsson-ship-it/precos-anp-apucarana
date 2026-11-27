@@ -1,13 +1,25 @@
 {
   "combustivel": "Gasolina comum",
   "cidade": "Apucarana-PR",
-  "periodo_inicio": "2026-11-15",
-  "periodo_fim": "2026-11-21",
+  "periodo_inicio": "2026-11-22",
+  "periodo_fim": "2026-11-28",
   "fonte": "ANP - Levantamento de Preços de Combustíveis (semanal)",
   "fonte_url": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas",
-  "arquivo": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc/2026/revendas_lpc_2026_11_15-2026_11_21.xlsx",
-  "gerado_em": "2026-11-26T13:30:25+00:00",
+  "arquivo": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arquivos-lpc/2026/revendas_lpc_2026_11_22-2026_11_28.xlsx",
+  "gerado_em": "2026-11-27T22:05:38+00:00",
   "postos": [
+    {
+      "cnpj": "11313479000132",
+      "nome": "Catuai Apucarana - Comercio De Combustiveis Ltda",
+      "razao": "Catuai Apucarana - Comercio De Combustiveis Ltda",
+      "bandeira": "Branca",
+      "endereco": "Avenida Minas Gerais, 860",
+      "bairro": "Jardim Apucarana",
+      "preco": 6.52,
+      "coleta": "2026-11-26",
+      "preco_anterior": null,
+      "variacao": "novo"
+    },
     {
       "cnpj": "16924981000101",
       "nome": "Auto Posto Vila Nova Ltda.",
@@ -16,9 +28,9 @@
       "endereco": "Avenida Minas Gerais, 3970",
       "bairro": "Vila Sao Miguel",
       "preco": 6.52,
-      "coleta": "2026-11-17",
-      "preco_anterior": 6.78,
-      "variacao": "baixou"
+      "coleta": "2026-11-23",
+      "preco_anterior": 6.52,
+      "variacao": "sem alteração"
     },
     {
       "cnpj": "07220788000190",
@@ -28,7 +40,7 @@
       "endereco": "Avenida Minas Gerais, 3201",
       "bairro": "Vila Sao Miguel",
       "preco": 6.54,
-      "coleta": "2026-11-18",
+      "coleta": "2026-11-23",
       "preco_anterior": 6.54,
       "variacao": "sem alteração"
     },
@@ -40,45 +52,8 @@
       "endereco": "Avenida Minas Gerais, 691",
       "bairro": "Vila Sao Miguel",
       "preco": 6.57,
-      "coleta": "2026-11-20",
-      "preco_anterior": 6.77,
-      "variacao": "baixou"
-    },
-    {
-      "cnpj": "13652189000149",
-      "nome": "Auto Posto Catarina Ltda",
-      "razao": "Auto Posto Catarina Ltda",
-      "bandeira": "Raizen",
-      "endereco": "Rodovia Do Cafe, S/N",
-      "bairro": "Rodovia",
-      "preco": 6.69,
-      "coleta": "2026-11-19",
-      "preco_anterior": 6.69,
-      "variacao": "sem alteração"
-    },
-    {
-      "cnpj": "10946659000199",
-      "nome": "Kreb E Kreb Comercio De Combustiveis E Lubrificantes Ltda",
-      "razao": "Kreb E Kreb Comercio De Combustiveis E Lubrificantes Ltda",
-      "bandeira": "Vibra",
-      "endereco": "Avenida Curitiba, 1428",
-      "bairro": "Centro",
-      "preco": 6.78,
-      "coleta": "2026-11-20",
-      "preco_anterior": 6.78,
-      "variacao": "sem alteração"
-    },
-    {
-      "cnpj": "11313479000132",
-      "nome": "Catuai Apucarana - Comercio De Combustiveis Ltda",
-      "razao": "Catuai Apucarana - Comercio De Combustiveis Ltda",
-      "bandeira": "Branca",
-      "endereco": "Avenida Minas Gerais, 860",
-      "bairro": "Jardim Apucarana",
-      "preco": 6.78,
-      "coleta": "2026-11-13",
-      "desatualizado": true,
-      "preco_anterior": 6.78,
+      "coleta": "2026-11-25",
+      "preco_anterior": 6.57,
       "variacao": "sem alteração"
     },
     {
@@ -88,36 +63,34 @@
       "bandeira": "Raizen",
       "endereco": "Avenida Minas Gerais, 508",
       "bairro": "Jardim Apucarana",
-      "preco": 6.78,
-      "coleta": "2026-11-13",
-      "desatualizado": true,
-      "preco_anterior": 6.78,
-      "variacao": "sem alteração"
-    },
-    {
-      "cnpj": "77758316000171",
-      "nome": "Posto Travain",
-      "razao": ",Travain Transportes E Comercio De Combustíveis Ltda.",
-      "bandeira": "Ipiranga",
-      "endereco": "Avenida Rio De Janeiro, 155",
-      "bairro": "Centro",
-      "preco": 6.79,
-      "coleta": "2026-11-17",
+      "preco": 6.57,
+      "coleta": "2026-11-25",
       "preco_anterior": null,
       "variacao": "novo"
     },
     {
       "cnpj": "10601388000130",
-      "nome": "Posto Brasil Sul II (Brz Sul Comercio De Combustiveis Ltda)",
+      "nome": "Brz Sul Comercio De Combustiveis Ltda",
       "razao": "Brz Sul Comercio De Combustiveis Ltda",
       "bandeira": "Vibra",
       "endereco": "Avenida Parana, 196",
       "bairro": "Vila Cassala",
-      "preco": 6.79,
-      "coleta": "2026-11-13",
-      "desatualizado": true,
-      "preco_anterior": 6.79,
-      "variacao": "sem alteração"
+      "preco": 6.59,
+      "coleta": "2026-11-26",
+      "preco_anterior": null,
+      "variacao": "novo"
+    },
+    {
+      "cnpj": "10946659000199",
+      "nome": "Kreb E Kreb Comercio De Combustiveis E Lubrificantes Ltda",
+      "razao": "Kreb E Kreb Comercio De Combustiveis E Lubrificantes Ltda",
+      "bandeira": "Vibra",
+      "endereco": "Avenida Curitiba, 1428",
+      "bairro": "Centro",
+      "preco": 6.59,
+      "coleta": "2026-11-27",
+      "preco_anterior": 6.78,
+      "variacao": "baixou"
     },
     {
       "cnpj": "03303619000163",
@@ -127,8 +100,19 @@
       "endereco": "Avenida Minas Gerais, 568",
       "bairro": "Jd Apucarana",
       "preco": 6.79,
-      "coleta": "2026-11-13",
-      "desatualizado": true,
+      "coleta": "2026-11-26",
+      "preco_anterior": null,
+      "variacao": "novo"
+    },
+    {
+      "cnpj": "77758316000171",
+      "nome": "Posto Travain",
+      "razao": ",Travain Transportes E Comercio De Combustíveis Ltda.",
+      "bandeira": "Ipiranga",
+      "endereco": "Avenida Rio De Janeiro, 155",
+      "bairro": "Centro",
+      "preco": 6.79,
+      "coleta": "2026-11-25",
       "preco_anterior": 6.79,
       "variacao": "sem alteração"
     }
